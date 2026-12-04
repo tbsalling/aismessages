@@ -5,9 +5,9 @@ traffic.
 
 ---
 
-## Version 6.0.0-SNAPSHOT
+## Version 6.0.0
 
-**Development Version**
+**Release Date:** 2026-12-04
 
 **Major Version Update - ITU-R M.1371-6 compliance, binary incompatible with 5.x**
 
@@ -279,7 +279,7 @@ for source changes.
   ITU-R M.1371-6 section, table and bit range (or IMO SN.1/Circ.289 for application specific messages), including
   units, scaling and not-available values.
 
-**Full Changelog:** https://github.com/tbsalling/aismessages/compare/aismessages-5.0.0...master
+**Full Changelog:** https://github.com/tbsalling/aismessages/compare/aismessages-5.0.0...aismessages-6.0.0
 
 ---
 
