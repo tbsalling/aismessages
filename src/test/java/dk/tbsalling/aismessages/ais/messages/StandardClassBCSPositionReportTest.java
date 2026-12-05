@@ -18,7 +18,6 @@ public class StandardClassBCSPositionReportTest {
         // Act
         AISMessage aisMessage = dk.tbsalling.aismessages.ais.messages.AISMessageFactory.create(null, null, null, nmeaMessage);
 
-        System.out.println(aisMessage.toString());
 
         // Assert
         assertEquals(AISMessageType.StandardClassBCSPositionReport, aisMessage.getMessageType());
@@ -53,7 +52,6 @@ public class StandardClassBCSPositionReportTest {
         // Act
         AISMessage aisMessage = dk.tbsalling.aismessages.ais.messages.AISMessageFactory.create(null, null, null, nmeaMessage);
 
-        System.out.println(aisMessage.toString());
 
         // Assert
         assertEquals(AISMessageType.StandardClassBCSPositionReport, aisMessage.getMessageType());
@@ -88,7 +86,6 @@ public class StandardClassBCSPositionReportTest {
         // Act
         AISMessage aisMessage = dk.tbsalling.aismessages.ais.messages.AISMessageFactory.create(null, null, null, nmeaMessage);
 
-        System.out.println(aisMessage.toString());
 
         // Assert
         assertEquals(AISMessageType.StandardClassBCSPositionReport, aisMessage.getMessageType());

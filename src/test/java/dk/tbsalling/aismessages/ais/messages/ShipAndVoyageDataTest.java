@@ -23,7 +23,6 @@ public class ShipAndVoyageDataTest {
         // Act
         AISMessage aisMessage = dk.tbsalling.aismessages.ais.messages.AISMessageFactory.create(null, null, null, nmeaMessage1, nmeaMessage2);
 
-        System.out.println(aisMessage.toString());
 
         // Assert
         assertEquals(AISMessageType.ShipAndVoyageRelatedData, aisMessage.getMessageType());
@@ -65,7 +64,6 @@ public class ShipAndVoyageDataTest {
         // Act
         AISMessage aisMessage = dk.tbsalling.aismessages.ais.messages.AISMessageFactory.create(now.toInstant(), "Test", tag, nmeaMessage1, nmeaMessage2);
 
-        System.out.println(aisMessage.toString());
 
         // Assert
         assertEquals(AISMessageType.ShipAndVoyageRelatedData, aisMessage.getMessageType());

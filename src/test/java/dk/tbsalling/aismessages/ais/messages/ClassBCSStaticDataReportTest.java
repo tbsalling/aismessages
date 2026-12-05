@@ -22,7 +22,6 @@ public class ClassBCSStaticDataReportTest {
         // Act
         AISMessage aisMessage = dk.tbsalling.aismessages.ais.messages.AISMessageFactory.create(null, null, null, nmeaMessage);
 
-        System.out.println(aisMessage.toString());
 
         // Assert
         assertEquals(AISMessageType.ClassBCSStaticDataReport, aisMessage.getMessageType());
@@ -57,7 +56,6 @@ public class ClassBCSStaticDataReportTest {
         // Act
         AISMessage aisMessage = dk.tbsalling.aismessages.ais.messages.AISMessageFactory.create(null, null, null, nmeaMessage);
 
-        System.out.println(aisMessage.toString());
     }
 
     @Test
@@ -69,7 +67,6 @@ public class ClassBCSStaticDataReportTest {
         // Act
         AISMessage aisMessage = dk.tbsalling.aismessages.ais.messages.AISMessageFactory.create(null, null, null, nmeaMessage);
 
-        System.out.println(aisMessage.toString());
 
         // Assert
         assertInstanceOf(ClassBCSStaticDataReport.class, aisMessage);
@@ -93,7 +90,6 @@ public class ClassBCSStaticDataReportTest {
         AISMessage aisMessagePartB = dk.tbsalling.aismessages.ais.messages.AISMessageFactory.create(null, null, null, nmeaMessageB);
 
         // Assert
-        System.out.println(aisMessagePartA.toString());
         assertTrue(aisMessagePartA instanceof ClassBCSStaticDataReport);
         if (aisMessagePartA instanceof ClassBCSStaticDataReport reportA) {
             assertEquals(24, aisMessagePartA.getMessageType().getCode());
@@ -110,7 +106,6 @@ public class ClassBCSStaticDataReportTest {
             assertNull(reportA.getVdesCapabilities());
         }
 
-        System.out.println(aisMessagePartB.toString());
         assertTrue(aisMessagePartB instanceof ClassBCSStaticDataReport);
         if (aisMessagePartB instanceof ClassBCSStaticDataReport reportB) {
             assertEquals(24, aisMessagePartB.getMessageType().getCode());
