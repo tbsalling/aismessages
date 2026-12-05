@@ -26,7 +26,6 @@ public class BinaryMessageMultipleSlotTest {
         // Act
         AISMessage aisMessage = dk.tbsalling.aismessages.ais.messages.AISMessageFactory.create(null, null, null, nmeaMessage1, nmeaMessage2);
 
-        System.out.println(aisMessage.toString());
 
         // Assert
         assertEquals(AISMessageType.BinaryMessageMultipleSlot, aisMessage.getMessageType());
@@ -55,7 +54,6 @@ public class BinaryMessageMultipleSlotTest {
         // Act
         AISMessage aisMessage = dk.tbsalling.aismessages.ais.messages.AISMessageFactory.create(null, null, null, nmeaMessage1, nmeaMessage2);
 
-        System.out.println(aisMessage.toString());
 
         // Assert
         assertEquals(AISMessageType.BinaryMessageMultipleSlot, aisMessage.getMessageType());

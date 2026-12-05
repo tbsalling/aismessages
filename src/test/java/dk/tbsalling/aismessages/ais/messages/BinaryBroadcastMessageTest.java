@@ -21,7 +21,6 @@ public class BinaryBroadcastMessageTest {
         // Act
         AISMessage aisMessage = AISMessageFactory.create(null, null, null, nmeaMessage);
 
-        System.out.println(aisMessage.toString());
 
         // Assert
         assertEquals(AISMessageType.BinaryBroadcastMessage, aisMessage.getMessageType());
@@ -42,7 +41,6 @@ public class BinaryBroadcastMessageTest {
         // Act
         AISMessage aisMessage = dk.tbsalling.aismessages.ais.messages.AISMessageFactory.create(null, null, null, nmeaMessage);
 
-        System.out.println(aisMessage.toString());
 
         // Assert
         assertEquals(316, ((BinaryBroadcastMessage) aisMessage).getDesignatedAreaCode());
@@ -59,7 +57,6 @@ public class BinaryBroadcastMessageTest {
         // Act
         AISMessage aisMessage = dk.tbsalling.aismessages.ais.messages.AISMessageFactory.create(null, null, null, nmeaMessage1, nmeaMessage2);
 
-        System.out.println(aisMessage.toString());
 
         // Assert
         assertEquals(88, ((BinaryBroadcastMessage) aisMessage).getDesignatedAreaCode());
@@ -76,7 +73,6 @@ public class BinaryBroadcastMessageTest {
         // Act
         AISMessage aisMessage = dk.tbsalling.aismessages.ais.messages.AISMessageFactory.create(null, null, null, nmeaMessage);
 
-        System.out.println(aisMessage.toString());
 
         // Assert
         assertTrue(aisMessage instanceof BinaryBroadcastMessage);
@@ -113,7 +109,6 @@ public class BinaryBroadcastMessageTest {
         // Act
         AISMessage aisMessage = dk.tbsalling.aismessages.ais.messages.AISMessageFactory.create(null, null, null, nmeaMessage);
 
-        System.out.println(aisMessage.toString());
 
         // Assert
         assertTrue(aisMessage instanceof BinaryBroadcastMessage);
@@ -149,7 +144,6 @@ public class BinaryBroadcastMessageTest {
         // Act
         AISMessage aisMessage = dk.tbsalling.aismessages.ais.messages.AISMessageFactory.create(null, null, null, nmeaMessage);
 
-        System.out.println(aisMessage.toString());
 
         // Assert
         assertTrue(aisMessage instanceof BinaryBroadcastMessage);
